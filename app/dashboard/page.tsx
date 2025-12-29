@@ -54,7 +54,7 @@ export default function DashboardPage() {
   ];
 
   const sidebarItems = [
-    { name: "Empleados", icon: Users, href: "#" },
+    { name: "Empleados", icon: Users, href: "/empleados" },
     { name: "Documentos", icon: FileText, href: "#" },
     { name: "Base de Datos", icon: Database, href: "#" },
     { name: "Reportes", icon: TrendingUp, href: "#" },
